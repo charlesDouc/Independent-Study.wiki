@@ -1,0 +1,5 @@
+* [Game Design Document](https://github.com/charlesDouc/Independent-Study/wiki/Game-Design-Document)
+   * [Overview](https://github.com/charlesDouc/Independent-Study/wiki/Overview---GDD)
+* [Development Notes]()
+* [Assets list]()
+* [Schedule]()
