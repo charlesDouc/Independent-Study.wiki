@@ -22,16 +22,16 @@ A first person view will allow a more immersive experience. It will also help me
 
 # Core Gameplay Mechanics (Brief)
 
-#### You are allowed to stop time
+* **You are allowed to stop time**
 With a special device that will be explained further down, player can stop time. Allowing him to enter a no time reality.
 
-#### Time is movement
+* **Time is movement**
 Knowing that time is a measure of movement and changes, living things and movement stops in the stand still reality. Although, motionless objects can become alive and pursue the player.
 
-#### Two separate visions of the same world
+* **Two separate visions of the same world**
 Reality is colourful where lights and sounds travel normally and are dynamic. On the other side, the environment is more oppressing. Scenes tend to be black and white and sounds are more echo-ish.
 
-#### Linear Progression
+* **Linear Progression**
 This is not an open world. It's somehow a long corridor with a narrative and a bunch of rooms. Although, it would be nice to have more than one solution to clear each one of them.
 
 ## Targeted platforms
@@ -55,3 +55,6 @@ Since the goal of this project is to end up with a short demo of a game, I think
 ## Influence 
 
 Before aboarding the style and the story of the game, I knew that sound would be an important aspect in the game. I decided to do some research with my experiences of games that use sound in a great way, stylisticly or with the mechanics itself. 
+
+
+
