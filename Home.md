@@ -4,8 +4,6 @@ Here's a list of different links. The GDD is updated frequently to make a cleare
 
 * [Game Design Document](https://github.com/charlesDouc/Independent-Study/wiki/Game-Design-Document)
    * [Overview]()
-
-
 * [Development Notes]()
 * [Assets list]()
 * [Schedule]()
