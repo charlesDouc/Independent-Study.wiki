@@ -31,13 +31,13 @@ Reality is colourful where lights and sounds travel normally and are dynamic. On
 * **Linear Progression**
 This is not an open world. It's somehow a long corridor with a narrative and a bunch of rooms. Although, it would be nice to have more than one solution to clear each one of them.
 
-## Targeted platforms
+# Targeted platforms
 
 The game will be developped in **Unity**. I'm more than confortable working with it and it wouldn't make any sense for me to use an other engine. That said, even if I'm interested in trying to develop games on other platforms, I will for now concentrate to release the game on PC. A Mac version can emerge out of it if the optimisation run smoothly. 
 
 The main part of the game will be developped on a PC. I want to minimise the number of time I will be converting the Unity project on Mac. It can sometime be a fenequy process.
 
-## Project Scope
+# Project Scope
 
 I have 12 weeks. At this point, I want to be clear on something. I won't be delivering a complete game. Instead, I wish to focus on a part of the game and release some kind of demo that serve as a glimpse of what the complete game could look like. That way, I can create a bigger narrative and a more complexe world/lore around it in the future. 
 
@@ -49,7 +49,7 @@ Something that I want to do this year with this project and others, is to add a 
 
 Since the goal of this project is to end up with a short demo of a game, I think it will be convenient to invest time into the publication. It can also help me decide in which direction the project will go in the future. 
 
-## Influence 
+# Influence 
 
 Before aboarding the style and the story of the game, I knew that sound would be an important aspect in the game. I decided to do some research with my experiences of games that use sound in a great way, stylisticly or with the mechanics itself. 
 
