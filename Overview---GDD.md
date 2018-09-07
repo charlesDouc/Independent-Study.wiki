@@ -1,6 +1,3 @@
-
-# Overview
-
 # Theme / Setting / Genre
 
 #### Theme
