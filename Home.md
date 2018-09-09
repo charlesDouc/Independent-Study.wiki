@@ -7,7 +7,7 @@ Here’s a list of different links. The GDD is updated frequently to make a clea
    * Detailed Mechanics
    * Story and Gameplay
    * Assets Creation
-* [**Development Notes**]()
+* [**Development Notes**](https://github.com/charlesDouc/Independent-Study/wiki/Development-Notes)
    * Prototypes
    * Useful Links
 * [**Assets list**](https://docs.google.com/spreadsheets/d/106domNG62d7cV88msg2kvgtRpf6d36SfeXZ8_EvYLCU/edit?usp=sharing)
