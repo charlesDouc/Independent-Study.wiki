@@ -8,5 +8,5 @@
 * [**Development Notes**]()
    * Prototypes
    * Useful Links
-* [Assets list]()
+* [**Assets list**](https://docs.google.com/spreadsheets/d/106domNG62d7cV88msg2kvgtRpf6d36SfeXZ8_EvYLCU/edit?usp=sharing)
 * [Schedule]()
