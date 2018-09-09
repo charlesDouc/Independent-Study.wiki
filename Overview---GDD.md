@@ -1,4 +1,4 @@
-[< Return to GDD's home page]()
+[< Return to GDD's home page](https://github.com/charlesDouc/Independent-Study/wiki/Game-Design-Document)
 
 # Theme / Setting / Genre
 
