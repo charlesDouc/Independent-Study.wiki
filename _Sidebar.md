@@ -7,6 +7,6 @@
    * Assets Creation
 * [**Development Notes**]()
    * Prototypes
-   * Useful Documentation
+   * Useful Links
 * [Assets list]()
 * [Schedule]()
