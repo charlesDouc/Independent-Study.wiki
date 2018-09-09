@@ -5,6 +5,8 @@
    * Detailed Mechanics
    * Story and Gameplay
    * Assets Creation
-* [Development Notes]()
+* [**Development Notes**]()
+   * Prototypes
+   * Useful Documentation
 * [Assets list]()
 * [Schedule]()
