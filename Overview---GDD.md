@@ -61,4 +61,5 @@ Since the goal of this project is to end up with a short demo of a game, I think
 
 * ***Fantastique* Genre**. Not to be mistaking with the general fantasy genre. No goblins and trolls here. Like mentioned above, it is the integration of supernatural elements into reality. The genre erupted mainly with work like *Le Horla* (1886) by Guy de Maupassant, but there are a lot of movies that got inspired by the movement. *Jacob's Ladder* (1990, Adrian Lyne) is a good example of it. However, the genre doesn't mean it needs to be set in the horror field. I think it lives more in the mystery side where it becomes difficult to determine what is real to what is not. A film that plays more on this note is *Big Fish* (2003) by Tim Burton.
 
+
 [< Return to GDD's home page](https://github.com/charlesDouc/Independent-Study/wiki/Game-Design-Document)
