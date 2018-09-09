@@ -57,6 +57,6 @@ Since the goal of this project is to end up with a short demo of a game, I think
 
 * **Bioshock (2K Games, 2007)** describes a dystopia. The ambiance, that can be quite dark, is not too horrific. The narrative format and progression are also interesting.
 
-* **[Mirror scene]() in Prince of Darkness (John Carpenter, 1987)**. I’m not really inspired by the movie itself, but the end-final image of the movie gives me the chills. Seeing someone falling into another reality and trying to come back is absolutely terrifying.
+* **[Mirror scene](https://youtu.be/JUJ6-nzpPig?t=1m5s) in Prince of Darkness (John Carpenter, 1987)**. I’m not really inspired by the movie itself, but the end-final image of the movie gives me the chills. Seeing someone falling into another reality and trying to come back is absolutely terrifying.
 
 * ***Fantastique* Genre**. Not to be mistaking with the general fantasy genre. No goblins and trolls here. Like mentioned above, it is the integration of supernatural elements into reality. The genre erupted mainly with work like *Le Horla* (1886) by Guy de Maupassant, but there are a lot of movies that got inspired by the movement. *Jacob's Ladder* (1990, Adrian Lyne) is a good example of it. However, the genre doesn't mean it needs to be set in the horror field. I think it lives more in the mystery side where it becomes difficult to determine what is real to what is not. A film that plays more on this note is *Big Fish* (2003) by Tim Burton.
