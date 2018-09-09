@@ -7,6 +7,8 @@ Here’s a list of different links. The GDD is updated frequently to make a clea
    * Detailed Mechanics
    * Story and Gameplay
    * Assets Creation
-* [Development Notes]()
+* [**Development Notes**]()
+   * Prototypes
+   * Useful Links
 * [Assets list]()
 * [Schedule]()
