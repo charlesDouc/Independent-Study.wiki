@@ -11,4 +11,4 @@ Here’s a list of different links. The GDD is updated frequently to make a clea
    * Prototypes
    * Useful Links
 * [**Assets list**](https://docs.google.com/spreadsheets/d/106domNG62d7cV88msg2kvgtRpf6d36SfeXZ8_EvYLCU/edit?usp=sharing)
-* [**Schedule**](https://docs.google.com/spreadsheets/d/1_twvtYf1YxCPqqzqUOrg9SAR4mkMZYSptmpX5ZXFcoM/edit?usp=sharing)
+* [**Tasks schedule**](https://docs.google.com/spreadsheets/d/1_twvtYf1YxCPqqzqUOrg9SAR4mkMZYSptmpX5ZXFcoM/edit?usp=sharing)
