@@ -2,4 +2,5 @@ Welcome to my development notes. Every week, I write down some thoughts about th
 
 Here's a list of special topic that will occur during the development of the game:
 * Prototypes
+* [MMDA method](https://github.com/charlesDouc/Independent-Study/wiki/MDMA-Method)
 * Useful Links
