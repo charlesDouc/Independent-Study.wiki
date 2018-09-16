@@ -18,7 +18,7 @@ To do so, I created a simple greybox scene in Unity, that will serve like an are
 
 The next step I took after the creation of my greybox scene was the cretion of a UML diagram for my main mechanics. Of course, this serve only as an introduction map for main classes, but it helps to organize the development process. This UML will grow as the complexity of the project evolve.
 
-![](https://drive.google.com/file/d/16YGDTZQA6ba9DtMQU5UGpjNpeKiBnzX7/view)
+![](https://charlesdoucet.com/wp-content/uploads/2018/09/uml-basic.jpg)
 
 For now, it is possible two switch between two realities with a left click. The method to do so is quite simple. There's first a bool to check in which reality the player lies. For the visual aspect of switching, I created two different post processing profiles. One of the two is colourful and bloomy while the other is black and white and dark. It's a simple effect, but it will do for now and will help understand the two realities while testing. 
 
