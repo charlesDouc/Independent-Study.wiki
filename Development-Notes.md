@@ -11,6 +11,7 @@ For the first week of development, I focused on setting up the project in Unity.
 
 I then started to implement some core mechanics that will be evolving in the next weeks. The goal was to set all the tools to be ready for experimentations. I don't want to look too much on the design (art) aspect of the game for now. I want to focus on establishing solid mechanics before thinking too much about narrative and art style. 
 
+
 ![](https://charlesdoucet.com/wp-content/uploads/2018/09/greybox-light.jpg)
 ![](https://charlesdoucet.com/wp-content/uploads/2018/09/greybox-dark.jpg)
 
