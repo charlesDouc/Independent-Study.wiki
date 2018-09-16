@@ -11,8 +11,8 @@ For the first week of development, I focused on setting up the project in Unity.
 
 I then started to implement some core mechanics that will be evolving in the next weeks. The goal was to set all the tools to be ready for experimentations. I don't want to look too much on the design (art) aspect of the game for now. I want to focus on establishing solid mechanics before thinking too much about narrative and art style. 
 
-![](https://drive.google.com/file/d/16YGDTZQA6ba9DtMQU5UGpjNpeKiBnzX7/view)
-![](https://drive.google.com/file/d/1HIXL5_3zJk6PZH3Sx7D1FC7Pt_1HuHHf/view?usp=sharing)
+![](https://charlesdoucet.com/wp-content/uploads/2018/09/greybox-light.jpg)
+![](https://charlesdoucet.com/wp-content/uploads/2018/09/greybox-dark.jpg)
 
 To do so, I created a simple greybox scene in Unity, that will serve like an arena for testing different mechanics. I've used meshes from other project to serve as placeholders for future art work. A firs person camera view is also integrated from the standard assets. It will serve me as a template for future modifications over the player's controls. Since lighting will be playing an important role in the mechanics (switching reality), I decided that it was important to put in place some lights effects in the scene, with some volumetric lighting.
 
