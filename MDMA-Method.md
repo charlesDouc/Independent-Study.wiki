@@ -8,7 +8,7 @@ The commits would become more like a timeline of ideas, suggesting how the game 
 
 In my experience with **GitHub**, I mostly use commits in a functional way. It helps me transfer my data to work on different computers or share my progress when it’s a group project. In other words, I don’t expoit them for research. 
 
-![](https://charlesdoucet.com/commits-line-previous/)
+![](https://charlesdoucet.com/wp-content/uploads/2018/09/commits-line-previous.jpg)
 
 When I look back to previous projects’ commits (solo), something is clear. The visual representation of the evolution is pretty linear. It started and it ended. No complexity or diversions. The only time branches are shown is often related to a bug that I had when committing. 
 
@@ -19,4 +19,5 @@ It’s true that previously, when something was not more necessary to keep in th
 Finally, by using this process, I think it will simplify my documentation and will represent an honest portrait of my game’s production by showing the good and bad results. I’m confident it will be integrated pretty easily and will be maintained for the duration of the first phase of development (this semester). I’ll post here an update and review of the workflow at the end of production. 
 
 For more information about **MDMA**, please refer to this website:
+
 [http://gamesasresearch.com/](http://gamesasresearch.com/)
