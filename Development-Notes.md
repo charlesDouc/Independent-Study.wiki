@@ -25,6 +25,7 @@ For now, it is possible two switches between two realities with a left click. Th
 
 I’ve also included a first nav mesh for AI. Agents have been placed on a simple object (vases) and would stick on the premade map (dodging models and obstacles). They, in addition, only begin to move towards the player when the stop reality is active. They don’t travel otherwise.
 
+
 # In preparation for the first prototype // 09.23.18
 
 Now that I have a rough prototype, everything is in place to start building mechanics and try iterations. For the next week, I’m going to work on developing mechanics more in depth. I have different ideas of how I want to approach some game aspects. For example, I still don’t know how I wish my AI to move. Slowly towards the player? Or shifting frame by frame in space? I’ve also not yet decided how I desire the clock device to appear on screen. As a traditional watch on the wrist? Or more like a pocket watch in the hand (always visible)?
