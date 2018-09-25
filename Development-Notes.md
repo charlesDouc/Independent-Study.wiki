@@ -3,7 +3,7 @@ Welcome to my development notes. Every week, I write down some thoughts about th
 Here’s a list of special topics that will occur during the game’s production :
 * Prototypes
 * [MMDA method](https://github.com/charlesDouc/Independent-Study/wiki/MDMA-Method)
-* Useful Links
+* [Useful Links](https://github.com/charlesDouc/Independent-Study/wiki/Useful-Links]
 
 # Rough prototype // 09.16.18
 
@@ -70,6 +70,5 @@ As I said earlier, the working clock in the scene works for now with actual 3D m
 For next week, I'll be going away from the greybox scene. I'll begin working on a prototype level that will be easier to test for an external viewer and player. Next week, I'll have my first feedback from others so I can continue after working on the actual final scene. The first prototype won't have an artistic value to it, it will still be raw and just the mechanics. 
 
 The AI is still in development and should be ready for the first prototype. I also have too many questions about the look of the special watch that the player will wear.
-
 
 
