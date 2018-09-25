@@ -37,7 +37,7 @@ I first added a simple counter that works in the back-end to record how much tim
 
 The biggest integration this week was time. Since it's playing an important role into the game, I needed a good time reference that would be present in all scenes. I also knew that I desire clocks to be important props in the scenery of my game. I'm not planning on putting UI elements on the front end of the screen like many popular games. I'm opting to have a more integrated UI inside the game itself so it don't break the immersion. 
 
-![]()
+![](https://charlesdoucet.com/wp-content/uploads/2018/09/clock-testing.jpg)
 
 That said I created a first testing clock model. I'm still not sure although if I want the needle to be actual 3D models or 2D textures that will be handle by a specific shader. For now, I tested with 3D needles that are living in the scene's space. One choice or the other will reside on the same time system anyway.
 
