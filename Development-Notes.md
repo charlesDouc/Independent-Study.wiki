@@ -3,7 +3,7 @@ Welcome to my development notes. Every week, I write down some thoughts about th
 Here’s a list of special topics that will occur during the game’s production :
 * Prototypes
 * [MMDA method](https://github.com/charlesDouc/Independent-Study/wiki/MDMA-Method)
-* [Useful Links](https://github.com/charlesDouc/Independent-Study/wiki/Useful-Links]
+* [Useful Links](https://github.com/charlesDouc/Independent-Study/wiki/Useful-Links)
 
 # Rough prototype // 09.16.18
 
