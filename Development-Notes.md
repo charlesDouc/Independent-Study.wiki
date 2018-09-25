@@ -25,12 +25,11 @@ For now, it is possible two switches between two realities with a left click. Th
 
 I’ve also included a first nav mesh for AI. Agents have been placed on a simple object (vases) and would stick on the premade map (dodging models and obstacles). They, in addition, only begin to move towards the player when the stop reality is active. They don’t travel otherwise.
 
-
-# In preparation for the first prototype // 09.23.18
-
 Now that I have a rough prototype, everything is in place to start building mechanics and try iterations. For the next week, I’m going to work on developing mechanics more in depth. I have different ideas of how I want to approach some game aspects. For example, I still don’t know how I wish my AI to move. Slowly towards the player? Or shifting frame by frame in space? I’ve also not yet decided how I desire the clock device to appear on screen. As a traditional watch on the wrist? Or more like a pocket watch in the hand (always visible)?
 
 That’s why as at this moment, I’ll begin using the MMDA method for my commits. I’ll have several branches, each testing something different. It would be easier for me to merge ideas and backtrack without any problems. A short description of how I’m introducing the MMMDA method can be found [here](https://github.com/charlesDouc/Independent-Study/wiki/MDMA-Method).
+
+# In preparation for the first prototype // 09.23.18
 
 This week, I mainly work on designing new aspect for the gameplays and the mechanics of the game. They're still a *work in progress* statue, so I won't talk too much about them here. Check out the GDD for more updated information about them. I'll focus more this week on the preparation for the first prototype and what I added in the current project state.
 
@@ -71,3 +70,6 @@ As I said earlier, the working clock in the scene works for now with actual 3D m
 For next week, I'll be going away from the greybox scene. I'll begin working on a prototype level that will be easier to test for an external viewer and player. Next week, I'll have my first feedback from others so I can continue after working on the actual final scene. The first prototype won't have an artistic value to it, it will still be raw and just the mechanics. 
 
 The AI is still in development and should be ready for the first prototype. I also have too many questions about the look of the special watch that the player will wear.
+
+
+
