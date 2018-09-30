@@ -71,4 +71,5 @@ For next week, I'll be going away from the greybox scene. I'll begin working on 
 
 The AI is still in development and should be ready for the first prototype. I also have too many questions about the look of the special watch that the player will wear.
 
+# The Alpha Prototype // 09.30.18
 
