@@ -73,3 +73,5 @@ The AI is still in development and should be ready for the first prototype. I al
 
 # The Alpha Prototype // 09.30.18
 
+![](https://charlesdoucet.com/wp-content/uploads/2018/09/alpha-prototype-entry-visual.jpg)
+
