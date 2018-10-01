@@ -75,6 +75,6 @@ The AI is still in development and should be ready for the first prototype. I al
 
 ![](https://charlesdoucet.com/wp-content/uploads/2018/09/alpha-prototype-entry-visual.jpg)
 
-![](https://charlesdoucet.com/wp-content/uploads/2018/09/trowing-mechanic-testing-velocity-1.gif)
+![ALT TEXT](https://charlesdoucet.com/wp-content/uploads/2018/09/trowing-mechanic-testing-velocity-1.gif)
 
 fc
