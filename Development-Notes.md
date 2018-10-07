@@ -73,8 +73,61 @@ The AI is still in development and should be ready for the first prototype. I al
 
 # The Alpha Prototype // 09.30.18
 
+This week marks the release of the alpha prototype. A first version that has for goal to reflect the base mechanics of the game. No art style has been integrated to this prototype, only working mechanics inside a greybox scene. This development notes focus on new systems and production challenges that had been integrated in the game. Click [here]() for more information about the prototype itself and the play testing sessions.
+
 ![](https://charlesdoucet.com/wp-content/uploads/2018/09/alpha-prototype-entry-visual.jpg)
+
+Lots of new systems and scripts were written this week. First of all, it’s important to mention that the whole project moved into a new render pipeline. Indeed, since the shader graph tool is compatible since last month with the new High Definition Render Pipeline (HDRP), I had no excuses not to try the new HD system. 
+
+The transition was relatively smooth. Although, many Unity’s based systems needed some adaptation. Of course all materials needed to be changed in HDRP. The Post-Processing is no more an asset to import in the project. You need now to integrate the new Post-Process Stack from the package manager. All the lighting works differently now and general settings must be passed by a volume systems (Skybox, fog, baking...)
+
+After a little time of adaptation, the project was ready to move forward. Already, I was able to see a huge difference in quality from the basic render system to the HDRP.  
+
+This week I’ve also found a nice mechanic that can become a core element in the game. Indeed, I found that the AI elements weren’t unique if it was a place everywhere. I then started thinking on diverse new mechanics that I can add to the game. I often end up with complex mechanics that would have required lots of explanation to prove their credibility in the context of the game.
+
+I found what I want while developing a simple pick up script. The player can throw objects, then stop time. The object would stay in the air. Its sound simple and elegant. I found the effect satisfying and applied it to the game.
 
 ![ALT TEXT](https://charlesdoucet.com/wp-content/uploads/2018/09/trowing-mechanic-testing-velocity-1.gif)
 
-fc
+One problem although it was that once time stopped, the velocity of thrown objects was equal to *Vector 3(0,0,0)*. That said, when time restarted, the object was only falling down, due to the normal force of gravity. I needed to create two simple functions (that would apply to any pickable object) so objects can remember their past velocities before time stopped. 
+
+```csharp
+	/* --- Where m_rb = gameObject.GetComponent<Rigidbody>(); ---*/
+    public void catchVelocity() {
+		// Catch current velocity of the object
+		if (m_rb != null)
+			m_currentVelocity = m_rb.velocity;
+	}
+
+	public void returnVelocity() {
+		// Return the correct velocity to the object
+		if (m_rb != null)
+			m_rb.velocity = m_currentVelocity;
+	}
+```
+
+With this system, the object will remember the velocity given by the throwing force or other sources. I’ve also decided that stopped object can’t be picked up and moved. It makes more sense since no motion is allowed unless the player itself. Moving objects in the stopped reality will only be possible through AI interaction (strongly linked with narrative elements). On the same topic, player can’t stop time while holding an object.
+
+I’ve also integrated a rotating system by dragging right mouse if the player is holding a pickable object. That way, it’s easier to manage the orientation when an object is thrown. 
+
+For the other objects in the scene that are moving, I decided to fake their physics. This is due to past projects and recommendations that when you can fake physics, you must fake physics. The subject is finicky and even if Unity has solid physics systems, it’s sometimes hard to get what you want. I have more control over objects’ properties when I code every movement and motions.
+
+# The Context Rooms 10.07.18
+
+This week, I did come back working on the alpha prototype. Something was missing for my play testers. Context. Even if I didn’t want to focus on art style and design aspects, I felt like I needed to include some context area where mechanics would make sense. That way it would be more playful and interesting for my play testers. 
+
+![](https://charlesdoucet.com/wp-content/uploads/2018/09/alpha-prototype-entry-visual.jpg)
+
+So, by still using cubes inside Unity, I created diverse rooms that can reflect mechanics in unique ways. Players would need to cross each room and I estimated the time of completion to be approximately 5 to 10 min. I found this scale of time more credible for collecting important data from players’ experience. 
+
+This evolution of the prototype also gave me the chance to develop new systems like triggers and respawning. Indeed, from past experience, I use trigger collider quite often. Although, I wanted this time to have one efficient script that would handle all the triggers. I used to have many code sheets for each individual trigger in a scene (which is counterproductive). 
+
+This time, the trigger script is populated by different public bools, each representing a specific function (respawn, kill, checkpoint, etc). It’s then easier to specify the role of each triggers by selecting the correct bool in the inspector directly. Each bool is then managed by **OnTriggerEnter()**, where the script filters every bool until it finds what function it needs to interact with the object. 
+
+The rooms themselves introduced some neat idea. For instance, the second room requires players to grab a platform, and throw it in the air, then stop time after climb on it and jump to the other side. Another idea that came up was to have a lot of falling objects, that the player could stop to naviguate directly on the objects to find a way out. 
+
+The result of those rooms proved to me that even without AI, a simple time stopping mechanic can bring a lot of unique gameplay scenarios. Of course, once AI will merge in the next prototype, everything will feel different. 
+
+![]()
+
+This week also marked the creation of a Discord server, dedicated to people who want to play test the game. It can be a really good platform for me to post updates on prototypes, find bugs and mostly, interact directly with players who experienced the game/prototype. I hope that I’ll be able to create a really small community of core play testers that would give me honest and specific opinion on the development of the game. If that’s the case, it can help me a lot in my research and documentation to make the game more coherent and playful.
