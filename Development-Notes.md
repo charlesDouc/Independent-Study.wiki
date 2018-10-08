@@ -87,7 +87,7 @@ This week I’ve also found a nice mechanic that can become a core element in th
 
 I found what I want while developing a simple pick up script. The player can throw objects, then stop time. The object would stay in the air. Its sound simple and elegant. I found the effect satisfying and applied it to the game.
 
-![ALT TEXT](https://charlesdoucet.com/wp-content/uploads/2018/09/trowing-mechanic-testing-velocity-1.gif)
+![ALT TEXT](https://media.giphy.com/media/fnlSAm0cLC4otek6yD/giphy.gif)
 
 One problem although it was that once time stopped, the velocity of thrown objects was equal to *Vector 3(0,0,0)*. That said, when time restarted, the object was only falling down, due to the normal force of gravity. I needed to create two simple functions (that would apply to any pickable object) so objects can remember their past velocities before time stopped. 
 
@@ -116,7 +116,7 @@ For the other objects in the scene that are moving, I decided to fake their phys
 
 This week, I did come back working on the alpha prototype. Something was missing for my play testers. Context. Even if I didn’t want to focus on art style and design aspects, I felt like I needed to include some context area where mechanics would make sense. That way it would be more playful and interesting for my play testers. 
 
-![](https://charlesdoucet.com/wp-content/uploads/2018/09/alpha-prototype-entry-visual.jpg)
+![](https://charlesdoucet.com/wp-content/uploads/2018/10/context-room-button.jpg)
 
 So, by still using cubes inside Unity, I created diverse rooms that can reflect mechanics in unique ways. Players would need to cross each room and I estimated the time of completion to be approximately 5 to 10 min. I found this scale of time more credible for collecting important data from players’ experience. 
 
@@ -128,6 +128,6 @@ The rooms themselves introduced some neat idea. For instance, the second room re
 
 The result of those rooms proved to me that even without AI, a simple time stopping mechanic can bring a lot of unique gameplay scenarios. Of course, once AI will merge in the next prototype, everything will feel different. 
 
-![]()
+![](https://charlesdoucet.com/wp-content/uploads/2018/10/discord-screenshot.jpg)
 
 This week also marked the creation of a Discord server, dedicated to people who want to play test the game. It can be a really good platform for me to post updates on prototypes, find bugs and mostly, interact directly with players who experienced the game/prototype. I hope that I’ll be able to create a really small community of core play testers that would give me honest and specific opinion on the development of the game. If that’s the case, it can help me a lot in my research and documentation to make the game more coherent and playful.
