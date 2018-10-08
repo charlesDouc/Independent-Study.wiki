@@ -73,7 +73,7 @@ The AI is still in development and should be ready for the first prototype. I al
 
 # The Alpha Prototype // 09.30.18
 
-This week marks the release of the alpha prototype. A first version that has for goal to reflect the base mechanics of the game. No art style has been integrated to this prototype, only working mechanics inside a greybox scene. This development notes focus on new systems and production challenges that had been integrated in the game. Click [here]() for more information about the prototype itself and the play testing sessions.
+This week marks the release of the alpha prototype. A first version that has for goal to reflect the base mechanics of the game. No art style has been integrated to this prototype, only working mechanics inside a greybox scene. This development notes focus on new systems and production challenges that had been integrated in the game. Click [here](https://github.com/charlesDouc/Independent-Study/wiki/Prototypes) for more information about the prototype itself and the play testing sessions.
 
 ![](https://charlesdoucet.com/wp-content/uploads/2018/09/alpha-prototype-entry-visual.jpg)
 
