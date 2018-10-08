@@ -75,7 +75,7 @@ The AI is still in development and should be ready for the first prototype. I al
 
 This week marks the release of the alpha prototype. A first version that has for goal to reflect the base mechanics of the game. No art style has been integrated to this prototype, only working mechanics inside a greybox scene. This development notes focus on new systems and production challenges that had been integrated in the game. Click [here](https://github.com/charlesDouc/Independent-Study/wiki/Prototypes) for more information about the prototype itself and the play testing sessions.
 
-![](https://charlesdoucet.com/wp-content/uploads/2018/09/alpha-prototype-entry-visual.jpg)
+![](https://charlesdoucet.com/wp-content/uploads/2018/10/alpha-prototype-fromUnity.jpg)
 
 Lots of new systems and scripts were written this week. First of all, it’s important to mention that the whole project moved into a new render pipeline. Indeed, since the shader graph tool is compatible since last month with the new High Definition Render Pipeline (HDRP), I had no excuses not to try the new HD system. 
 
