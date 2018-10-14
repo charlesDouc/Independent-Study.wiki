@@ -3,7 +3,7 @@ Welcome to my Game Design Document for this project. Here's the list of content 
 
 * [Overview](https://github.com/charlesDouc/Independent-Study/wiki/Overview---GDD)
 * Detailed Mechanics
-* Story and Gameplay
+* [Story and Gameplay](https://github.com/charlesDouc/Independent-Study/wiki/Story-and-Gameplay)
 * Assets Creation
 
 
