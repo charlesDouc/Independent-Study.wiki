@@ -157,3 +157,5 @@ Now that I have a first iteration of the watch device, I can reflect its design 
 Since I started creating 3D assets, I established a creation workflow for my models. I don’t want to end up with hundreds of **.blend** files (one for each object). I prefer having one file that will regroup one kind of object, for instance, standard wall elements. From there, I can export a specific object from the *Blender* scene in a **.FBX**. It’s easy from there to texture the element in *Substance Painter* and transfer everything in Unity after. 
 
 I try to have the same mesh available in different textures. For example, a standard wall (2.5m X 3m) can be made from brick, concrete, metal, etc. It can also be a bottom wall or iteration of the same materials.
+
+Of course, I developed some narrative aspects for the final prototype. Everything new can be found [this]() page.
