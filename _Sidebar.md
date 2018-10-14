@@ -3,7 +3,7 @@
 * [**Game Design Document**](https://github.com/charlesDouc/Independent-Study/wiki/Game-Design-Document)
    * [Overview](https://github.com/charlesDouc/Independent-Study/wiki/Overview---GDD)
    * Detailed Mechanics
-   * Story and Gameplay
+   * [Story and Gameplay](https://github.com/charlesDouc/Independent-Study/wiki/Story-and-Gameplay)
    * Assets Creation
 * [**Development Notes**](https://github.com/charlesDouc/Independent-Study/wiki/Development-Notes)
    * [Prototypes](https://github.com/charlesDouc/Independent-Study/wiki/Prototypes)
