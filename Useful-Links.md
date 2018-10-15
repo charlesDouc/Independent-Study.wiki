@@ -15,4 +15,4 @@
 
 # Inspiration
 
-*[Control Panels](http://control--panel.com) (Style and design)
+* [Control Panels](http://control--panel.com) (Style and design)
