@@ -23,6 +23,6 @@ We are still studying the effect of the watch on the body when at state in the i
 * Spectrums don’t normally travel. We observe that the eye only catches light in drastic contrast of black and white. We are yet not sure if the lights’ waves are being affected.
 * Subjects tried to relocate objects around in the *Interval*, but failed each time. We hypothese that the effect of motion not existing anymore is exempting the subject himself.
 * The *Interval* seems to leave trace on the reality. It’s often hard to discern, but some manifestations appeared our past experiences. 
-* An unknown force seems to follow subjects in the *Interval*. We are still studying it, but we can reassure any future subject that it is not a threat. We placed a receptor on the watch that lights up when this anomaly is surfacing.
+* An unknown force seems to follow subjects in the *Interval*. We are still studying it, but we can reassure any future subject that we do not identify it as a threat. We placed a receptor on the watch that lights up when this anomaly is surfacing.
 
 The watch device is not for public distribution. It’s a topic of science and research. Although, if you’re interested to test it for yourself, please join the subject team and help us investigate the *Interval*. Contact us for more information.
