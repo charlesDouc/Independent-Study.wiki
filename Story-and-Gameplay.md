@@ -1,4 +1,6 @@
-# The Watch Device - Lab Article
+This page is dedicated to the narrative aspect of the game. The way I want to explain story elements is by telling them from the game reality. Most of the topics below are described by the fictional research centre, a great focus of the game narrative.
+
+# The Watch Device - Research Centre Article
 
 This device is one of the inventions made by us at *Present Sensorial Lab and Tech*. The subject’s body who wears it is connected directly to the mechanical components of this watch by two needles situated at the back. The goal of this perfusion is to access the neural system of the subject and enable new bonds and data to be transferred to his brain. 
 
