@@ -2,7 +2,7 @@ This page is dedicated to the narrative aspect of the game. The way I want to ex
 
 # The Watch Device - Research Centre Article
 
-This device is one of the inventions made by us at *Present Sensorial Lab and Tech*. The subject’s body who wears it is connected directly to the mechanical components of this watch by two needles situated at the back. The goal of this perfusion is to access the neural system of the subject and enable new bonds and data to be transferred to his brain. 
+This device is one of the inventions made by us at *Chronos Technologies*. The subject’s body who wears it is connected directly to the mechanical components of this watch by two needles situated at the back. The goal of this perfusion is to access the neural system of the subject and enable new bonds and data to be transferred to his brain. 
 
 The watch can also tell the heartbeat of a subject via a second screen located in the upper right corner of the main frame. While this device can indeed show current **time** and vital sign to someone, its primary goal goes beyond that. 
 
@@ -12,7 +12,7 @@ So, what does it mean to **feel** time?
 
 First, we need to define what time is in a physical environment. Here on Earth, time is a measure of motion, of changes. It calculates, for instance, by units, the rotation of Earth (24h) or a complete orbit around the Sun (1 year). Even if most humans’ activities refer time as a denomination (age, calendar, history, etc.), there’s another dimension to it. 
 
-We, at *Present Sensorial Lab and Tech*, define time in three main categories, perceived by all individual: **Past**, **Present** and **Future**. While the first and the last one is still unknown and vague to us, we focused most of our production and research on the **Present**. It’s a formidable topic. Even if we understand what the present should signify, we are not sure how to represent it. The moment you think of the present, the brain is already memorizing the past. And while you can expect some present events (a pencil falling from a table), your intellect is projecting a near future. In other words, it’s quite difficult to catch the present. 
+We, at *Chronos Technologies*, define time in three main categories, perceived by all individual: **Past**, **Present** and **Future**. While the first and the last one is still unknown and vague to us, we focused most of our production and research on the **Present**. It’s a formidable topic. Even if we understand what the present should signify, we are not sure how to represent it. The moment you think of the present, the brain is already memorizing the past. And while you can expect some present events (a pencil falling from a table), your intellect is projecting a near future. In other words, it’s quite difficult to catch the present. 
 
 That’s where our most recent invention comes in. The watch has the capability to communicate time directly to your brain and focus on the present instant. The result is stunning. Subjects feel like time literally stops, stuck in the exact point between the past and the future. We like to call that state, the *Interval* (see the article on this topic for more information).
 
