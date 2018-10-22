@@ -160,6 +160,8 @@ I try to have the same mesh available in different textures. For example, a stan
 
 Of course, I developed some narrative aspects for the final prototype. Everything new can be found [this](https://github.com/charlesDouc/Independent-Study/wiki/Story-and-Gameplay) page.
 
+# World Building // 10.21.18
+
 This week, I mainly work on asset creation and world building. I defined a method to construct my levels and scenes in Unity. It’s the first time I’m building a world on this scale, so I had to find a method that would be efficient and productive. I decided to go with the snapping tool and using my standard walls (2.5m X 3m). 
 
 ![](https://charlesdoucet.com/wp-content/uploads/2018/10/alley-scene-preparation.jpg)
