@@ -158,4 +158,4 @@ Since I started creating 3D assets, I established a creation workflow for my mod
 
 I try to have the same mesh available in different textures. For example, a standard wall (2.5m X 3m) can be made from brick, concrete, metal, etc. It can also be a bottom wall or iteration of the same materials.
 
-Of course, I developed some narrative aspects for the final prototype. Everything new can be found [this]() page.
+Of course, I developed some narrative aspects for the final prototype. Everything new can be found [this](https://github.com/charlesDouc/Independent-Study/wiki/Story-and-Gameplay) page.
