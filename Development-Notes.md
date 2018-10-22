@@ -159,3 +159,37 @@ Since I started creating 3D assets, I established a creation workflow for my mod
 I try to have the same mesh available in different textures. For example, a standard wall (2.5m X 3m) can be made from brick, concrete, metal, etc. It can also be a bottom wall or iteration of the same materials.
 
 Of course, I developed some narrative aspects for the final prototype. Everything new can be found [this](https://github.com/charlesDouc/Independent-Study/wiki/Story-and-Gameplay) page.
+
+This week, I mainly work on asset creation and world building. I defined a method to construct my levels and scenes in Unity. It’s the first time I’m building a world on this scale, so I had to find a method that would be efficient and productive. I decided to go with the snapping tool and using my standard walls (2.5m X 3m). 
+
+![](https://charlesdoucet.com/wp-content/uploads/2018/10/alley-scene-preparation.jpg)
+![](https://charlesdoucet.com/wp-content/uploads/2018/10/alley-scene-building.jpg)
+
+The first scene, I decided to build, was the *Dark alley*, the first scene of the game. The player would navigate in a dirty and claustrophobic alley to get in the research lab. The place is unusual for a research lab, and the architecture is contrasting. This scene requires a lot of details and technic, but it’s a good start point to achieve an efficient building method. 
+
+For now, the *Dark alley* scene has more than a dozen unique models, sketched in *Blender* and textured in *Substance*. I’m also working with shader graph in Unity to reach some effects like water puddles on the floor. Here’s a quick list of new 3D models:
+
+* Alley Stairs 
+* Antenna
+* Building Corner
+* Electric Pole
+* Electric Pole Lamp
+* Roof—Fancy
+* Garage Door
+* Garage Lamp
+* Lamp Door
+* Long Windows
+* Metal Door
+* Roof Corner—Fancy
+* Slide Windows
+* Fire Exit Stairs
+
+Again, this week I did not focus on the mechanics. I think I really needed to start my assets and I know that my main scripts for the mechanics are written and functional. 
+
+The second big aspect of this week's progress goes into the world lore and narrative elements. I started writing about the different component living in a fictional context. I created a fake company named *Chronos Technologies*, responsible for the creation of the watch. They are primarily studying the effect of time and the stopped reality that I now call, the *interval* (easier to say and more symbolic).
+
+![](https://charlesdoucet.com/wp-content/uploads/2018/10/chronosLogoConstruction.jpg)
+
+Of course, creating a company requires me to also create an image for that company. After numerous iterations and feedback, I finally end up with a final logo. I needed that logo to be easily redoubled in 3D and could also use neon. The final look of the logo also let me animate the lights to create a passing time effect (in the *hourglass*).
+
+The name *Chronos* comes, of course, from the Greek Mythology. Chronos was the god of Time and Destiny. It fits exactly the focus researches of the centre.
