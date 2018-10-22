@@ -173,17 +173,12 @@ For now, the *Dark alley* scene has more than a dozen unique models, sketched in
 
 * Alley Stairs 
 * Antenna
-* Building Corner
 * Electric Pole
-* Electric Pole Lamp
-* Roof—Fancy
 * Garage Door
-* Garage Lamp
-* Lamp Door
-* Long Windows
+* Lamps
 * Metal Door
-* Roof Corner—Fancy
-* Slide Windows
+* Roof and Corners
+* Windows
 * Fire Exit Stairs
 
 Again, this week I did not focus on the mechanics. I think I really needed to start my assets and I know that my main scripts for the mechanics are written and functional. 
