@@ -185,8 +185,8 @@ Again, this week I did not focus on the mechanics. I think I really needed to st
 
 The second big aspect of this week's progress goes into the world lore and narrative elements. I started writing about the different component living in a fictional context. I created a fake company named *Chronos Technologies*, responsible for the creation of the watch. They are primarily studying the effect of time and the stopped reality that I now call, the *interval* (easier to say and more symbolic).
 
-![](https://charlesdoucet.com/wp-content/uploads/2018/10/chronosLogoConstruction.jpg)
-
 Of course, creating a company requires me to also create an image for that company. After numerous iterations and feedback, I finally end up with a final logo. I needed that logo to be easily redoubled in 3D and could also use neon. The final look of the logo also let me animate the lights to create a passing time effect (in the *hourglass*).
+
+![](https://charlesdoucet.com/wp-content/uploads/2018/10/chronosLogoConstruction.jpg)
 
 The name *Chronos* comes, of course, from the Greek Mythology. Chronos was the god of Time and Destiny. It fits exactly the focus researches of the centre.
