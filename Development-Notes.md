@@ -190,3 +190,21 @@ Of course, creating a company requires me to also create an image for that compa
 ![](https://charlesdoucet.com/wp-content/uploads/2018/10/chronosLogoConstruction.jpg)
 
 The name *Chronos* comes, of course, from the Greek Mythology. Chronos was the god of Time and Destiny. It fits exactly the focus researches of the centre.
+
+# Details // 10.28.18
+
+This week again, I focused on the design aspect and the world building. I decided to add details to the alley scene before going on with the rest of the game. I know that this single phase is probably the most detailed environment that will be in the final prototype. The majority of the other scenes will be taking places inside the research lab.
+
+I spent some time rethinking the layout of the alley scene. Where do I want the research centre? At first, it was supposed to be discrete and emerge between other simple buildings. Although, I find having the research lab centred down the alley road to have more impact. While the player needs to walk some distance to get inside it, you always see it on the screen and the design of the building with its lights and concrete material contrasts with the general atmosphere of the sene. 
+
+Talking about the Chronos building, I integrated an animated version of the logo inside the scene. The animation is coded in C#, and do not come from Blender directly. In fact, the animation is simply a switch of materials on separate game objects. I wanted the animation to work with neon lights (emission materials). It replicates the movement of an hourglass. The *sand* seems to flow from the top to the bottom section of the clock. Once all the sand moved down, the hour glass rotates, and repeat its loop animation. 
+
+A major improvement that happened in my world building workflow is the use of external resources for generic materials. I used to do them myself in *Substance Painter* (for bricks, asphalt, concrete, etc.). Although, it required me a lot of time to produce them and I wasn’t satisfied with their end results.
+
+That’s why, from a colleague’s suggestion, I started using the materials available on *[Poliigon](https://www.poliigon.com)*. With a freelancer subscription, it gives me access to many HD materials for commercial usage. Of course, all the unique meshes that I create in Blender are still textured by me in Substance. Most of the *Poliigon* materials are applied for standard objects (walls, pavement, ground, etc.). Each material comes with a high map, which is good for adding dimensions and relief to the scene. 
+
+Now, I started adding water puddles to the scene with reflection and all. But it started to act a buggy. I decided at this point that I passed enough time on the alley scene and that my workflow for building levels was now well established. 
+
+That said, even if the alley scene is still missing details, I’m going forward with the actual **Beta Prototype**. This prototype will be a part of the final prototype. I want to introduce to my player some of the puzzles and gameplay that will be kept for the last version. I’ll try to have this prototype ready as soon as possible (even if some props are missing). 
+
+I think the world I’m trying to illustrate have more and more context. I think it’s time to return into the coding and start building playable levels and puzzles.  
