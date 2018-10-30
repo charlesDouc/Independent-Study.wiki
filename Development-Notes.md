@@ -199,6 +199,9 @@ I spent some time rethinking the layout of the alley scene. Where do I want the 
 
 Talking about the Chronos building, I integrated an animated version of the logo inside the scene. The animation is coded in C#, and do not come from Blender directly. In fact, the animation is simply a switch of materials on separate game objects. I wanted the animation to work with neon lights (emission materials). It replicates the movement of an hourglass. The *sand* seems to flow from the top to the bottom section of the clock. Once all the sand moved down, the hour glass rotates, and repeat its loop animation. 
 
+![](https://charlesdoucet.com/wp-content/uploads/2018/10/alleyScene-update.jpg)
+![](https://charlesdoucet.com/wp-content/uploads/2018/10/Chronos-logo-inGame.jpg)
+
 A major improvement that happened in my world building workflow is the use of external resources for generic materials. I used to do them myself in *Substance Painter* (for bricks, asphalt, concrete, etc.). Although, it required me a lot of time to produce them and I wasn’t satisfied with their end results.
 
 That’s why, from a colleague’s suggestion, I started using the materials available on *[Poliigon](https://www.poliigon.com)*. With a freelancer subscription, it gives me access to many HD materials for commercial usage. Of course, all the unique meshes that I create in Blender are still textured by me in Substance. Most of the *Poliigon* materials are applied for standard objects (walls, pavement, ground, etc.). Each material comes with a high map, which is good for adding dimensions and relief to the scene. 
