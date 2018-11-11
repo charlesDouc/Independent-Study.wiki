@@ -211,3 +211,17 @@ Now, I started adding water puddles to the scene with reflection and all. But it
 That said, even if the alley scene is still missing details, I’m going forward with the actual **Beta Prototype**. This prototype will be a part of the final prototype. I want to introduce to my player some of the puzzles and gameplay that will be kept for the last version. I’ll try to have this prototype ready as soon as possible (even if some props are missing). 
 
 I think the world I’m trying to illustrate have more and more context. I think it’s time to return into the coding and start building playable levels and puzzles.  
+
+# Lights problems // 11.04.18
+
+This week was a struggle. I began to work on the interior levels (inside the lab), but I wanted to decide the type lighting of those scenes before starting building them. The thing is, lighting in Unity is kind of my “bête noire” of the software (with animations). I’ve always been confused with the baking process and the light probes for instance.
+
+Lucky for me, my recent subscription to Unity, provided access to complete classes on different topics. I jumped in the two hours complete tour of lighting to get my difficulties out the way. While the class was useful and quite interesting, the main problem when I got back into my project, is that I use the high-definition render pipeline. Like skyboxes, post processing and shaders, lights and probes are also managed differently in HDRP.  
+
+This means that all the stuff I learned, needed to be converted into a new workflow, that doesn’t have a lot of documentation on it (since HDRP is still in preview). I struggled a lot with the reflection probe and bake lights that don’t look good. 
+
+After too many tests, I decided to go on with a mixed setup. While some lights are emissive and baked, other lights in the scene will be in real time (spotlights and point lights). Many objects are also baked for the reflection probes, but not for light maps. This working process also helps me build stuff faster and gives a preview on how it’s going to look like, since it’s not always baking in the background (even in low details).
+
+Working with real-time lighting won’t be much of a problem for my game. I don’t think the configuration will affect the performance of the game on the long shot. Maybe if I have more complicated meshes and more detailed environment, I’ll provide more places for baked lights, but for now, real-time will be more productive and should not interfere with the general performance of the game. 
+
+I feel this week I past too much time on the question. In the end, I’m a bit irritated by the lighting system in Unity. I need to focus more, for now on, on the **Beta Prototype**, to deliver it in less than two weeks.
