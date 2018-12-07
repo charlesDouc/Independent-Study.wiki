@@ -225,3 +225,66 @@ After too many tests, I decided to go on with a mixed setup. While some lights a
 Working with real-time lighting won’t be much of a problem for my game. I don’t think the configuration will affect the performance of the game on the long shot. Maybe if I have more complicated meshes and more detailed environment, I’ll provide more places for baked lights, but for now, real-time will be more productive and should not interfere with the general performance of the game. 
 
 I feel this week I past too much time on the question. In the end, I’m a bit irritated by the lighting system in Unity. I need to focus more, for now on, on the **Beta Prototype**, to deliver it in less than two weeks.
+
+# Level Design // 11.25.18
+
+I combined this week notes with the last two weeks since they are all talking about the same subject. Levels (or gameplay). At first I wanted the test subject to complete different rooms, puzzles. By passing a room, the player would be granted a score (on 100%) depending on its performance. This can be calculated by speed, reflexes, errors and missteps. After a series of room, creating a stage, the player will be taking back to a waiting room. I’ll talk later about this specific room, but for now, what’s important to remember, is that if you failed a stage (below the passing score) you need to retake, or leave the lab (end of the game). 
+
+By this notion, I decided not to include death into my game. The reason is that it doesn’t fit the context. Why the lab would set up death threat in their test? They don’t want to scare their subjects (yet). Also, as mentioned in the narratives, the real purpose of research for the lab is the study of the supernatural effect in the interval (manifestation of nature). Again, why the lab would try to kill you before you access to the point where nature begins to appear. That said, the passing score was an idea to integrate a failing aspect, while letting the player alive. The score would be visible in every room, via old dial panels. It will go up and down in real time so the player can always look up on how they are doing. 
+
+The waiting room would be the place between stages. The player will find in that room information about the next stage, a computer where he can register how he is feeling and in the centre an apple. The fruit can be eaten or not. The point of having an apple is to monitor nature forces coming closer to the player. Since it would be the only pure natural object in the scene, it would be affected by supernatural forces first. The more stages the player completely, the more corrupted the apple becomes. This also explains the purpose of the passing score. If the score is too low, the player’s interaction with the Interval wouldn’t be powerful enough to get nature attention. That’s why a passing score is important to the research of the lab, to be sure that nature will manifest at one point. 
+
+![]()
+
+While all that sounds good on paper, the application of it was different. After many iterations of building something, then immediately throw it away, I found the progress aspect of the game to be uninteresting. It felt too much like a Portal game, with different mechanics. You’re in a lab, testing a device and pass multiple rooms with different challenges. It wasn’t weird and unique enough. 
+
+Then, I suddenly got inspired by listening to the music of Alon Mor, [Presudeos](#), and got a vision of dystopia. The mysterious sounds that merge and fall like water in the song made me put more chaos in the navigation through the lab.
+
+That’s when the idea of Little Town came to life. A hub that gets modified between stages. It would be a small representation of a fake town where puzzles will occur in “common day life” scenarios. The relaxation room would still be there and would act as the entrance to the town. The village itself will consist of only one main street, proposing a perfect American dream vision. It would have the same fake feel as a theme park like Disney, and I like that. I’ve always found fascinating how those magic places are mainly made of facades, but no ones really see behind it. I think it fits perfectly in the context of my lab.
+
+![]()
+
+The existence of Little Town is also a perfect excuse to integrate some mannequins. Since everything about that place is fake and far from natural, mannequins would not appear to be out of context. Then, later in the game, I can make those mannequins come to live with the supernatural force that hunts the player. I think it gives me the possibility to make some creepy and intense moment, while staying out of the horror scope. 
+
+The town will also have multiple ads panel, where I can display player score and the current time in the scene. I picture a town hall at the end of the street, with a tower clock overlooking the village. Other special buildings would include a theatre, a market, a bank and multiple other apartments. Depending on the current stage player is doing, the access to those buildings would change as for the objective you need to complete.
+
+An example scenario would be the *Mail Stage*, where different boxes would stand in the middle of the street. On each box, a name would be marked and correspond to an apartment’s occupant. The player would have to deliver the boxes under an impossible limit of time (forcing him to use the watch device to stop the time). The trick is, you need to ring at each door and wait until the door opens to successfully deliver the package. Plus, not everyone will open the door immediately (players would be able to hear footsteps inside, approaching the door). That said, the player would need to synchronize himself on the package delivery and the moment the occupants’ door open.
+
+I think that’s all about the rethinking of the level design and progress. I’ll try to give some life to Little Town over the next week, and complete the relaxation room as well.
+
+# Fall 2018, That's a Wrap // 12.02.18
+
+This week, I focused on integrating elements in Little Town. Most of the work was made in Blender, since I needed to create a lot of 3D assets and tracing their specific UVs. The scene is also now lighted up with street lights. You can also find ring buttons beside each apartment door present in the scene. A glowing fake moon is also standing in the sky.
+
+I placed for now some generic materials on the buildings (mostly bricks), but I find it cheap. The general look of the main street is still too bland for me. I think it’s nice to have access to Poliigon’s textures, but I need to find a more unique art style. Since I’m alone in the development of the game, most of my meshes are made quickly to improve the production’s progress.
+
+![]()
+![]()
+
+That said, my 3D models end up looking blocky and sharp on their corner. Which is fine by me, knowing that I’m not an experienced 3D artist (only one year since my introduction on the topic). I think I can exploit this aesthetic and assume it 100% when it comes to the texturing. If my meshes are flat and simple, my textures should feel the same. I find it odd to have some high resolution and photorealistic maps put on forms with no details to them. Anyway, I will experiment on the matter during the holiday.
+
+The relaxation room has been updated as well. There’s now an exit door, where the player will be able to exit the lab, and at the same time, finish his current game (roll credit). Why should you stay in the lab if you’re not comfortable with the lab’s experiments? There’s also a huge map on a wall where the plan of Little Town will stand on. A mirror was also put there to give the impression of being observed. The apple sits on a pedestrian looking like the Chronos Technologies logo.      
+
+Now that the fall semester is over, I think it's important to list down some important aspects that need to be answered next Winter.
+
+### To do list for next Winter (Not in priority)
+
+* **Sound design**—Including music, ambient and voices (if needed). We’ll see what’s possible to do during the short time of production. 
+* **Building levels**—I plan to have 3 distinct stages counting the *Mail* one detailed in last week’s note.
+* **Polish mechanics**—Some scripts need to be revised. Also, I think about writing a unique fps controller, not using the Unity Standard Asset one.
+* **Get some attention**—This one is easier said than done, but needs to be tried. I need to start publishing articles on the game and reach an audience.
+
+### Holiday list (Needs to be done before next semester)
+
+* **Original Art Style**—Revisit some textures and find a way to give more personality to the visual aspect of the game.
+* **Reorganized the project**— The asset folder needs to be reorganized. Also, I need to ask myself if the HDRP is still relevant for my project and not just another layer of complexity.
+* **Reorganized the wiki**—Dolcumentation of this project is crucial, but some aspect of it doesn’t work. For instance, the assets lists became obsolete due to the exponential number of creation that was made on the go. Same for the schedule, it would be useful in a team project, but in a solo project, it becomes inefficient compared to the good and old paper list. I’ll also add a *reference* section to list down inspirations and readings relevant to the production.
+
+### Wishlist (What would be awesome to have)
+
+* **A solid intro**—I have in mind a great introduction for the game before the player starts to do the levels (lab entrance, getting the watch, lab history ride).
+* **Voice acting**—Because why not? 
+* **Adapting environment**—Depending on the player’s score for instance, the lab could reward him or punish him in some ways (mainly around the relaxation room).
+* **Splash Screen**—Underrated in many games, I think it would be cool to integrate the unity logo in the game context at the launch of the app.
+
+That’s it for now. I will integrate a dev notes for what happened during the holidays, but as for the fall 2018 production, it’s a wrap. 
