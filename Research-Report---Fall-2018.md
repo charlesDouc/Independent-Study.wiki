@@ -56,4 +56,4 @@ I don’t know where this project will terminate or if it ends at all. I must sa
 
 This last semester was intense, but worth it. I think you can’t really know how complex making a game is until you get yourself into it. It’s the hard way of doing it, however, in my opinion, it’s also the most satisfying and interesting approach to work in the game industry. After all, I don’t want to end up as a number for a company, doing the same routine over and over again. That’s just not my thing.
 
-CD
+**CD**
