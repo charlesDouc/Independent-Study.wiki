@@ -238,7 +238,7 @@ The waiting room would be the place between stages. The player will find in that
 
 While all that sounds good on paper, the application of it was different. After many iterations of building something, then immediately throw it away, I found the progress aspect of the game to be uninteresting. It felt too much like a Portal game, with different mechanics. You’re in a lab, testing a device and pass multiple rooms with different challenges. It wasn’t weird and unique enough. 
 
-Then, I suddenly got inspired by listening to the music of Alon Mor, [Presudeos](#), and got a vision of dystopia. The mysterious sounds that merge and fall like water in the song made me put more chaos in the navigation through the lab.
+Then, I suddenly got inspired by listening to the music of Alon Mor, [Presudeos](https://www.youtube.com/watch?v=RiJMwKdFJTI), and got a vision of dystopia. The mysterious sounds that merge and fall like water in the song made me put more chaos in the navigation through the lab.
 
 That’s when the idea of Little Town came to life. A hub that gets modified between stages. It would be a small representation of a fake town where puzzles will occur in “common day life” scenarios. The relaxation room would still be there and would act as the entrance to the town. The village itself will consist of only one main street, proposing a perfect American dream vision. It would have the same fake feel as a theme park like Disney, and I like that. I’ve always found fascinating how those magic places are mainly made of facades, but no ones really see behind it. I think it fits perfectly in the context of my lab.
 
