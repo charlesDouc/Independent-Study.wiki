@@ -234,7 +234,7 @@ By this notion, I decided not to include death into my game. The reason is that 
 
 The waiting room would be the place between stages. The player will find in that room information about the next stage, a computer where he can register how he is feeling and in the centre an apple. The fruit can be eaten or not. The point of having an apple is to monitor nature forces coming closer to the player. Since it would be the only pure natural object in the scene, it would be affected by supernatural forces first. The more stages the player completely, the more corrupted the apple becomes. This also explains the purpose of the passing score. If the score is too low, the player’s interaction with the Interval wouldn’t be powerful enough to get nature attention. That’s why a passing score is important to the research of the lab, to be sure that nature will manifest at one point. 
 
-![]()
+![](https://charlesdoucet.com/wp-content/uploads/2018/12/original-level.jpg)
 
 While all that sounds good on paper, the application of it was different. After many iterations of building something, then immediately throw it away, I found the progress aspect of the game to be uninteresting. It felt too much like a Portal game, with different mechanics. You’re in a lab, testing a device and pass multiple rooms with different challenges. It wasn’t weird and unique enough. 
 
@@ -242,7 +242,7 @@ Then, I suddenly got inspired by listening to the music of Alon Mor, [Presudeos]
 
 That’s when the idea of Little Town came to life. A hub that gets modified between stages. It would be a small representation of a fake town where puzzles will occur in “common day life” scenarios. The relaxation room would still be there and would act as the entrance to the town. The village itself will consist of only one main street, proposing a perfect American dream vision. It would have the same fake feel as a theme park like Disney, and I like that. I’ve always found fascinating how those magic places are mainly made of facades, but no ones really see behind it. I think it fits perfectly in the context of my lab.
 
-![]()
+![](https://charlesdoucet.com/wp-content/uploads/2018/12/little-town.png)
 
 The existence of Little Town is also a perfect excuse to integrate some mannequins. Since everything about that place is fake and far from natural, mannequins would not appear to be out of context. Then, later in the game, I can make those mannequins come to live with the supernatural force that hunts the player. I think it gives me the possibility to make some creepy and intense moment, while staying out of the horror scope. 
 
@@ -258,8 +258,8 @@ This week, I focused on integrating elements in Little Town. Most of the work wa
 
 I placed for now some generic materials on the buildings (mostly bricks), but I find it cheap. The general look of the main street is still too bland for me. I think it’s nice to have access to Poliigon’s textures, but I need to find a more unique art style. Since I’m alone in the development of the game, most of my meshes are made quickly to improve the production’s progress.
 
-![]()
-![]()
+![](https://charlesdoucet.com/wp-content/uploads/2018/12/little-town-lit.jpg)
+![](https://charlesdoucet.com/wp-content/uploads/2018/12/relaxation-room.png)
 
 That said, my 3D models end up looking blocky and sharp on their corner. Which is fine by me, knowing that I’m not an experienced 3D artist (only one year since my introduction on the topic). I think I can exploit this aesthetic and assume it 100% when it comes to the texturing. If my meshes are flat and simple, my textures should feel the same. I find it odd to have some high resolution and photorealistic maps put on forms with no details to them. Anyway, I will experiment on the matter during the holiday.
 
