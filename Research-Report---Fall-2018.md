@@ -1,4 +1,4 @@
-[< Go back to the report page](https://github.com/charlesDouc/Independent-Study/wiki/Research-Reports)
+[< Go back to the reports page](https://github.com/charlesDouc/Independent-Study/wiki/Research-Reports)
 
 *This report will talk about my experience, and the challenges I faced during the first production phase of Interval. For an in depth and raw vision on the game’s development, read the dev notes accessible [here]().*
 
