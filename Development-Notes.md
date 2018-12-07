@@ -269,22 +269,22 @@ Now that the fall semester is over, I think it's important to list down some imp
 
 ### To do list for next Winter (Not in priority)
 
-* **Sound design**—Including music, ambient and voices (if needed). We’ll see what’s possible to do during the short time of production. 
-* **Building levels**—I plan to have 3 distinct stages counting the *Mail* one detailed in last week’s note.
-* **Polish mechanics**—Some scripts need to be revised. Also, I think about writing a unique fps controller, not using the Unity Standard Asset one.
-* **Get some attention**—This one is easier said than done, but needs to be tried. I need to start publishing articles on the game and reach an audience.
+* **Sound design**— Including music, ambient and voices (if needed). We’ll see what’s possible to do during the short time of production. 
+* **Building levels**— I plan to have 3 distinct stages counting the *Mail* one detailed in last week’s note.
+* **Polish mechanics**— Some scripts need to be revised. Also, I think about writing a unique fps controller, not using the Unity Standard Asset one.
+* **Get some attention**— This one is easier said than done, but needs to be tried. I need to start publishing articles on the game and reach an audience.
 
 ### Holiday list (Needs to be done before next semester)
 
 * **Original Art Style**—Revisit some textures and find a way to give more personality to the visual aspect of the game.
 * **Reorganized the project**— The asset folder needs to be reorganized. Also, I need to ask myself if the HDRP is still relevant for my project and not just another layer of complexity.
-* **Reorganized the wiki**—Dolcumentation of this project is crucial, but some aspect of it doesn’t work. For instance, the assets lists became obsolete due to the exponential number of creation that was made on the go. Same for the schedule, it would be useful in a team project, but in a solo project, it becomes inefficient compared to the good and old paper list. I’ll also add a *reference* section to list down inspirations and readings relevant to the production.
+* **Reorganized the wiki**— Documentation of this project is crucial, but some aspect of it doesn’t work. For instance, the assets lists became obsolete due to the exponential number of creation that was made on the go. Same for the schedule, it would be useful in a team project, but in a solo project, it becomes inefficient compared to the good and old paper list. I’ll also add a *reference* section to list down inspirations and readings relevant to the production.
 
 ### Wishlist (What would be awesome to have)
 
-* **A solid intro**—I have in mind a great introduction for the game before the player starts to do the levels (lab entrance, getting the watch, lab history ride).
-* **Voice acting**—Because why not? 
+* **A solid intro**— I have in mind a great introduction for the game before the player starts to do the levels (lab entrance, getting the watch, lab history ride).
+* **Voice acting**— Because why not? 
 * **Adapting environment**—Depending on the player’s score for instance, the lab could reward him or punish him in some ways (mainly around the relaxation room).
-* **Splash Screen**—Underrated in many games, I think it would be cool to integrate the unity logo in the game context at the launch of the app.
+* **Splash Screen**— Underrated in many games, I think it would be cool to integrate the unity logo in the game context at the launch of the app.
 
 That’s it for now. I will integrate a dev notes for what happened during the holidays, but as for the fall 2018 production, it’s a wrap. 
