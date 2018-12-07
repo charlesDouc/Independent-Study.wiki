@@ -1,6 +1,6 @@
-# Research Report—Fall 2018
-
 *This report will talk about my experience, and the challenges I faced during the first production phase of Interval. For an in depth and raw vision on the game’s development, read the dev notes accessible [here]().*
+
+### First phase overview
 
 Yes, I did it again. I threw myself into another project, way bigger than me. Although, this one requires even more effort and has a much larger scale than anything I worked on before. To be honest, it’s scary, but that sentiment is easily eclipsed by the thrilling aspect that comes out of the project. Since the concretization of the task last Spring, there’s not one day that I passed without thinking about this game. It’s the first time that I put so much consideration into a creation. I should feel tired now, after 12 weeks of intense production, however, on the contrary, I’m still feeling excited regarding it. 
 
