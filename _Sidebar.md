@@ -9,6 +9,7 @@
    * [Prototypes](https://github.com/charlesDouc/Independent-Study/wiki/Prototypes)
    * [MMDA method](https://github.com/charlesDouc/Independent-Study/wiki/MDMA-Method)
    * [Useful Links](https://github.com/charlesDouc/Independent-Study/wiki/Useful-Links)
+   * [Fall 2018 Dev Notes](https://github.com/charlesDouc/Independent-Study/wiki/Fall-2018-Development-Notes)
 * [**Research Reports**](https://github.com/charlesDouc/Independent-Study/wiki/Research-Reports)
    * [Fall 2018 Report](https://github.com/charlesDouc/Independent-Study/wiki/Research-Report---Fall-2018)
    * Winter 2019 Report
