@@ -5,6 +5,9 @@ Here’s a list of special topics that occur during the game’s production :
 * [MMDA method](https://github.com/charlesDouc/Independent-Study/wiki/MDMA-Method)
 * [Useful Links](https://github.com/charlesDouc/Independent-Study/wiki/Useful-Links)
 
+The Fall 2018 dev notes have been moved here : 
+* [Fall 2018 Dev Notes]()
+
 # Rough prototype // 09.16.18
 
 For the first week of development, I focused on setting up the project in Unity. From downloading a bunch of useful assets (Standard Assets, Post Processing Profile, Shader graph, volumetric lighting) that will be employed in the final game. 
