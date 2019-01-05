@@ -9,6 +9,7 @@ Here’s a list of different links. The GDD is updated frequently to make a clea
    * Assets Creation
 * [**Development Notes**](https://github.com/charlesDouc/Independent-Study/wiki/Development-Notes)
    * [Prototypes](https://github.com/charlesDouc/Independent-Study/wiki/Prototypes)
+   * [Fall 2018 Dev Notes](https://github.com/charlesDouc/Independent-Study/wiki/Fall-2018-Development-Notes)
    * [MMDA method](https://github.com/charlesDouc/Independent-Study/wiki/MDMA-Method)
    * [Useful Links](https://github.com/charlesDouc/Independent-Study/wiki/Useful-Links)
 * [**Research Reports**](https://github.com/charlesDouc/Independent-Study/wiki/Research-Reports)
