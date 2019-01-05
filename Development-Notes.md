@@ -6,7 +6,7 @@ Here’s a list of special topics that occur during the game’s production :
 * [Useful Links](https://github.com/charlesDouc/Independent-Study/wiki/Useful-Links)
 
 The Fall 2018 dev notes have been moved here : 
-* [Fall 2018 Dev Notes]()
+* [Fall 2018 Dev Notes](https://github.com/charlesDouc/Independent-Study/wiki/Fall-2018-Development-Notes)
 
 # Rough prototype // 09.16.18
 
