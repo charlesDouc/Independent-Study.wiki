@@ -12,4 +12,5 @@
 * [**Research Reports**](https://github.com/charlesDouc/Independent-Study/wiki/Research-Reports)
    * [Fall 2018 Report](https://github.com/charlesDouc/Independent-Study/wiki/Research-Report---Fall-2018)
    * Winter 2019 Report
+* [**Reference**](https://github.com/charlesDouc/Independent-Study/wiki/Reference)
 * [**Prototypes**](https://github.com/charlesDouc/Independent-Study/wiki/Prototypes)
