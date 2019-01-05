@@ -1,3 +1,5 @@
+This is a collection of notes taken during the Fall 2018 development period. 
+
 # Rough prototype // 09.16.18
 
 For the first week of development, I focused on setting up the project in Unity. From downloading a bunch of useful assets (Standard Assets, Post Processing Profile, Shader graph, volumetric lighting) that will be employed in the final game. 
