@@ -59,7 +59,7 @@ Working on levels’ theme was part of my work this week, but I also wanted to h
 
 So we have the Test-Subject (player/protagoniste), the CEO/Scientist (antagoniste) and Nature (symbolic). Each of these characters has effects and visions on each other. I illustrated this relation on a triangle showing the basic links between each of them. 
 
-![]()
+![](https://charlesdoucet.com/wp-content/uploads/2019/01/charactersRelation.jpg)
 
 Let’s begin with the CEO/Scientific since he’s the reason why there is a story in the first place. Without him, there would have been no research, no Test-Subject, thus, no interactions with natures. Of course, that’s not the case. While studying the Interval, he encountered Nature’s forces and became fascinated by it. He tries to understand who’s pulling the string behind those manifestations and is, in a way, the incarnation of man’s curiosity. He seeks the power of Nature. Although, Nature is not that easily approachable. 
 
