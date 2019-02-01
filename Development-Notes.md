@@ -79,3 +79,31 @@ Maybe this sounds complicated, but I hope not! I’m trying to get the narrative
 That said, working on the characters also helped as a good starting point for the general art style. Knowing that, I’m not that good for modelling characters, we can forget about the realistic graphics (they can still have realistic lighting and effect tho). I’m at the moment experimenting in Blender in the creation of those characters and should have something to show on the subject next week. I’ll also present each character more in depth in the narrative section of the wiki once they are complete.
 
 For now, I’m looking forward to having a load of materials, including at least one level, to present over next week. So far, so good.
+
+# New Tools and Mechanics Review // 01.30.19
+
+This week was productive on a lot of aspects. Let’s begin by talking about two new tools that helped me a lot into my grey boxing of scenes and levels. Unity sends me an email last week promoting two packages available in the software, **Pro Builder** and **Pro Grid**. Basically, they enable you to create meshes and edit them directly in the editor as well as snapping them easily on a grid. 
+
+This is a big-time saver. Normally, even for basic shapes, I needed to pass in Blender before assembling stuff in Unity. Working with Pro Builder helps me grey boxing efficiently without worrying with Blender imports settings and proportions. The best thing about it is that, once a grey boxing is done, I can just export it to Blender and start adding details to the level over the basic meshes. 
+
+That said, I started building levels using this tool and only focused on level design while doing it.
+
+![]()
+
+Getting back in the construction of actual gameplay, I polished the interactions/mechanics already coded. For instance, now, when the player is hovering an intractable object, there is a cursor animation to give feedback that you can do something with an object (pick up/pressed). 
+
+The pickup mechanic has been enhanced. While holding, the object won’t pass through other colliders. This required me to rewrite the majority of the code, but it works pretty well now. If the object gets stuck behind an obstacle, it will always find its way back (quickly) to the initial pick up area position. 
+
+I’m experimenting with different feelings for the fps controller. I’m trying to make it as responsive as possible, but also, as conceptual as possible. That said, I think the fps controller will be tweaked again for a couple of weeks, after behind test by players and put into more context. 
+
+Finally, I put some time into the art style, because sometimes, I just have an idea that I need to try out. I’m pretty happy with my research on the subject this week. I developed a pair of glasses that would be worn by the CEO/Scientist character. The glasses have displays for lenses, giving me the ability to put and animate anything on them. 
+
+![]()
+
+The glasses are already in the Unity project, and well implemented with their materials. For now the displays are not interactive, but I will add a canvas on each of them so I could change their visual.
+
+Working on the levels this week made me think of something. Do I want to create puzzles? This is something that I never really thought of. From the beginning, I have scenario ideas, mechanics, but now that I’m putting everything together, what do I want? I think this is a huge mistake on my part, for not prototyping my mechanics enough at the start of the project. 
+
+Puzzles are challenging to make. You need to *catch* player’s attention and make him think. While I’m sure my mechanics can work for a puzzle game, I’m not sure if it’s the best avenue. I think I can implement some puzzle in the gameplay, but my inexistent experience in the matter would make it really difficult for me to develop a whole game (or even only 3 levels), making the development out of scope. 
+
+That’s when the idea of speed came in. I want the game to feel nervous, swift. In the Interval, it should feel oppressing, not safe. That’s why I can go further on the idea of only puzzles. Although, I still need to make the objectives interesting for the players. I’ll continue to experience this week on the matter while continuing to work on the levels.
