@@ -6,9 +6,10 @@
 * [NavMesh Basic Tutorial](https://www.youtube.com/watch?v=CHV1ymlw-P8) (Brackeys tutorial) 
 * [Unity Probuilder Blog Article](https://unity3d.com/fr/how-to/fast-worldbuilding-with-ProBuilder?utm_campaign=saas_global_nurture_2019-01-Paid-subs-CLC-monthly&utm_content=2019-CLC-Monthly-artists-Pro-Builder-workflows&utm_medium=email&utm_source=Eloqua)(Unity Worldbuilding for quick level design)
 
-# Reference
+# Game Design
 
 * [www.gamesasresearch.com](http://www.gamesasresearch.com) (MDMA Method)
+* [What makes a good puzzle?](https://www.youtube.com/watch?v=zsjC6fa_YBg)
 
 # Specific Code Helper
 
