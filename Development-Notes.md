@@ -72,8 +72,6 @@ To summarize all that:
 * CEO/Scientific is using Test-Subject as a lure to get closer to Nature.
 * Nature is pursing Test-Subject and CEO/Scientific since both are breaking the rules by entering the Interval. 
 
-![]()
-
 Maybe this sounds complicated, but I hope not! I’m trying to get the narrative elements as simple as possible, knowing that I’m already evoking a complicated theme of time (it’s always a mess). I’m trying to get a new perspective on the matter without touching any of the time travel cliché.
 
 That said, working on the characters also helped as a good starting point for the general art style. Knowing that, I’m not that good for modelling characters, we can forget about the realistic graphics (they can still have realistic lighting and effect tho). I’m at the moment experimenting in Blender in the creation of those characters and should have something to show on the subject next week. I’ll also present each character more in depth in the narrative section of the wiki once they are complete.
