@@ -88,7 +88,7 @@ This is a big-time saver. Normally, even for basic shapes, I needed to pass in B
 
 That said, I started building levels using this tool and only focused on level design while doing it.
 
-![]()
+![](https://charlesdoucet.com/wp-content/uploads/2019/01/pro-grid-interval.jpg)
 
 Getting back in the construction of actual gameplay, I polished the interactions/mechanics already coded. For instance, now, when the player is hovering an intractable object, there is a cursor animation to give feedback that you can do something with an object (pick up/pressed). 
 
@@ -98,7 +98,7 @@ I’m experimenting with different feelings for the fps controller. I’m trying
 
 Finally, I put some time into the art style, because sometimes, I just have an idea that I need to try out. I’m pretty happy with my research on the subject this week. I developed a pair of glasses that would be worn by the CEO/Scientist character. The glasses have displays for lenses, giving me the ability to put and animate anything on them. 
 
-![]()
+![](https://charlesdoucet.com/wp-content/uploads/2019/01/glasses-interval.jpg)
 
 The glasses are already in the Unity project, and well implemented with their materials. For now the displays are not interactive, but I will add a canvas on each of them so I could change their visual.
 
