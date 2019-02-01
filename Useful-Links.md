@@ -15,6 +15,6 @@
 
 * [Pick-Up objects mechanic](https://answers.unity.com/questions/1268357/pick-upthrow-object.html)
 
-# Inspiration
+# Moodboard
 
 * [Control Panels](http://control--panel.com) (Style and design)
