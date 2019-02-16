@@ -157,7 +157,7 @@ If the player gets to his objective under the right times, he would get a *promo
 
 I don’t know if that makes sense.
 
-![]()
+![](https://charlesdoucet.com/wp-content/uploads/2019/02/layout_paper_stage1.jpg)
 
 Moving on, the layout of the level. I first sketched down a map of the area. The player begins in the hall, with his list of tasks well in view (it will be present in each room like current time). The hall has a big clock in the centre. The office has two main branches. One is where the player will find the meeting rooms and the employees’ room. On the other branch, it’s where all the offices are and where your desk is. At the back is the presentation room, where the pitch will be held. It’s a small theatre with PowerPoint projected. 
 
