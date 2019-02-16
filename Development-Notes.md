@@ -105,3 +105,71 @@ Working on the levels this week made me think of something. Do I want to create 
 Puzzles are challenging to make. You need to *catch* player’s attention and make him think. While I’m sure my mechanics can work for a puzzle game, I’m not sure if it’s the best avenue. I think I can implement some puzzle in the gameplay, but my inexistent experience in the matter would make it really difficult for me to develop a whole game (or even only 3 levels), making the development out of scope. 
 
 That’s when the idea of speed came in. I want the game to feel nervous, swift. In the Interval, it should feel oppressing, not safe. That’s why I can go further on the idea of only puzzles. Although, I still need to make the objectives interesting for the players. I’ll continue to experience this week on the matter while continuing to work on the levels.
+
+# Tutorial Stage // 02.06.19
+
+The grey boxing continued this week. I focused on the *tutorial* part that I consider to be right before the real beginning of the game. The player would go quickly over a few rooms to understand the mechanics, right after getting the watch device. 
+
+It will also be the path to access the *Relaxation Room* and where levels will start from. Working on this tutorial part also helps me to nailed down more responsive interactions, has stated last week for instance with the enhancement of the pick up mechanics. 
+
+My goal, gameplay-wise, is to find a way to push players to switch between reality and the Interval, without having to put a timer on how much time you can stay in the interval. The second room in the tutorial is quite representative of this aspect. While there are platforms activating and deactivating quickly, you need to jump on them to reach the exit door. The thing is, while you can enter the Interval to get on a platform, the door is synchronized to be closed at the same time the platforms are activated. That way, the player needs to come back in reality to pass the exit door. It’s a simple trick, but I think it can be applied to much more complex situation in other levels.
+
+![]()
+![]()
+
+The same kind of trick is used for picking up objects. To create a platform by throwing in the air an object, you need to enter the interval while the object is in mid-air. Although, you can’t interact with the world (pushing buttons, hold objects) while you are in the Interval. Making it impossible to stay in that state since the game needs interactions in reality to go forward.
+
+Another mechanic is the *surfing platform* which is a bit more complicated. Not that it’s rocket science to understand, but it’s more difficult to implement code-wise. The pitch is that if the player return to reality while standing on a platform (normally moving by force or through gravity) it will get the same velocity as the platform, creating the effect of surfing/moving with the platform. This idea can bring a lot of possible scenarios. In the tutorial, I integrated a sample projector for instance. If the player push a button, a platform is thrown. The player then needs to stop time, get on the platform, and return to reality to travel with the platform towards a higher platform.
+
+While this idea sounds good on paper, I couldn’t find a way to properly integrate in the code, yet. I tried giving the velocity to the player directly through the rigidbody. It seems pretty simple and straightforward. However, Physics is not that easy in Unity. The engine has some issue with the transform of velocity on the player, primarily because there’s a character controller on the player object. This component cancels the rigidbody velocity when inputs are made. 
+
+I’ve also tried with parenting. When the player is on a platform while being in the Interval, the Player object would then become a child of the platform object and move in relation to the platform’s position. Again, looks fine on paper, but parenting the player enable some weird effects. The directional inputs given by the user still mess up. The player will start to spin, and ends up in the air. Sometime, it will just fly away to infinity and beyond. 
+
+That said, I didn’t want to pass too much time trying to find another solution. I decided to move on with other levels so I could get more work done. If I have an idea to implement the *surfing mechanic* in one of the first levels, I’ll rework the code and make it work.
+
+# The Office Stage // 02.13.19
+
+This week, I got back on paper to sketch down some level ideas. While I already have my gameplay theme for each of the 3 levels (clock perfect, lights/colours and sounds), I didn’t have the context quite right. I’m still using Little Town idea, that is, making experiment looks like you are doing everyday tasks. 
+
+On that I brainstormed on each level purpose. I decided that the goal of those experimentations on the test subject (from the perspective of the lab) is to make them feel like a better citizen, or *how* they could be a better citizen with the device watch. This would make the watch device feels more like a future market product available to the general public. It will also aboard the theme of identity towards the test subject since, in this game, test subject should be representing an ordinary citizen. 
+
+From there, I found some catch phrase that could be a focus for each level:
+
+1. Be a boss (Clock perfect)
+2. Be a hero (Lights and colours)
+3. Be a star (Sounds)
+
+Each of the levels is happening in a different building in Little Town (hub). For now, let’s concentrate on the first level, *Be a Boss*. In this level, everything is a question of timing. The challenge won’t be demanding, but the flow will be the main interest of this level. I want it to be fast paced. 
+
+The events would take place in a typical office. The player would have a list of task to do:
+
+* Go to a meeting
+* Take a coffee and great with coworkers
+* Go to your desk
+* Pitch an idea
+* Get a promotion (or get fired)
+
+Basically this list of tasks would need to be complete inside an out of measure short time. That said, the player would have to navigate the office, mostly in the Interval, to access the tasks at the precise moment on the clock. 
+
+Since all interactions seems to be having some sort of interactions with other NPC, let’s clarified that it is not the case. All other coworkers are mannequins. Everything is artificial. I imagine each interaction to get activated by pushing a button. Mannequins would then move, in a minimal way, like animatronic.
+
+If the player gets to his objective under the right times, he would get a *promotion* when visiting the boss. If not he would get *fired* and receive a bad score for the experiment, given by the lab. Gameplay-wise, the player would need to use its environment to get to his objectives faster. I’m trying to make those objectives accessible in reality too, so the player can see easily the profit of using the watch device. For instance, while going to your desk, you need to pass a section of offices (in line and separate by doors). You can either traverse the area normally to get to your desk, or you can use props (chairs, plants, table) to make your way above the sea of offices, by creating platforms and by switching in the Interval.
+
+I don’t know if that makes sense.
+
+![]()
+
+Moving on, the layout of the level. I first sketched down a map of the area. The player begins in the hall, with his list of tasks well in view (it will be present in each room like current time). The hall has a big clock in the centre. The office has two main branches. One is where the player will find the meeting rooms and the employees’ room. On the other branch, it’s where all the offices are and where your desk is. At the back is the presentation room, where the pitch will be held. It’s a small theatre with PowerPoint projected. 
+
+The boss office is on the second floor, but in the centre of the building. That said, each room has windows given to the boss office. I wanted to recreate some sort of prison esthetic, with an effect of the panopticon. That way the player would always sense to be seen by a higher presence. This a feature of this level, but it’s also there everywhere in the game. Technically, the player is observed by the lab all the time, as well as by nature each time he goes into the Interval. Of course all that won’t be felt promptly in the first stage. That’s why I decided to have the boss office overseeing what the player is doing, just to get a preview of one major theme used in the game.
+
+The boss would also be a mannequin, I might change his position depending on where the player is in the office. That way, the player could look up and see through the office’s windows a shadowy figure, no matter where he stands in the office.
+
+I know I know. This feels like a lot for one level. But I rather create an interesting level with context than an empty space with moving platforms and some puzzles. I now want to try to implement gameplay directly in Unity and see what happens. It will be a prototype after all! Some ideas might work like a charm, others might crash instantly. 
+
+![]()
+![]()
+
+The layout has already been transferred to Unity. Even the presentation has been already furnished. I hope to finish the level over the next week and have the layout of level 2 (*Be a Hero*) complete on paper and even put in blockout.
+
+I’m a bit behind schedule now, because of the time I attributed to the theme of each level. But if I have the time, a wish list item for level 1, would be that if you are promoted, you’ll have time to get to your *daughter’s* dance show across the street. Making allusion to another catch phrase *Be a Better Father*. Of course, if you get fired, you can’t get there in time. Making you, a failure, in your attempts of becoming a better citizen. That’s a bit of a stretch to realize, but man, it would help in getting that utopia/dystopia feeling.
