@@ -114,8 +114,8 @@ It will also be the path to access the *Relaxation Room* and where levels will s
 
 My goal, gameplay-wise, is to find a way to push players to switch between reality and the Interval, without having to put a timer on how much time you can stay in the interval. The second room in the tutorial is quite representative of this aspect. While there are platforms activating and deactivating quickly, you need to jump on them to reach the exit door. The thing is, while you can enter the Interval to get on a platform, the door is synchronized to be closed at the same time the platforms are activated. That way, the player needs to come back in reality to pass the exit door. It’s a simple trick, but I think it can be applied to much more complex situation in other levels.
 
-![]()
-![]()
+![](https://charlesdoucet.com/wp-content/uploads/2019/02/tutorialStage.jpg)
+![](https://charlesdoucet.com/wp-content/uploads/2019/02/stageTutorial_canon.jpg)
 
 The same kind of trick is used for picking up objects. To create a platform by throwing in the air an object, you need to enter the interval while the object is in mid-air. Although, you can’t interact with the world (pushing buttons, hold objects) while you are in the Interval. Making it impossible to stay in that state since the game needs interactions in reality to go forward.
 
@@ -167,8 +167,9 @@ The boss would also be a mannequin, I might change his position depending on whe
 
 I know I know. This feels like a lot for one level. But I rather create an interesting level with context than an empty space with moving platforms and some puzzles. I now want to try to implement gameplay directly in Unity and see what happens. It will be a prototype after all! Some ideas might work like a charm, others might crash instantly. 
 
-![]()
-![]()
+![](https://charlesdoucet.com/wp-content/uploads/2019/02/stage1_blockout.jpg)
+![](https://charlesdoucet.com/wp-content/uploads/2019/02/stage1_presentionRoom1.jpg)
+![](https://charlesdoucet.com/wp-content/uploads/2019/02/stage1_presentionRoom2.jpg)
 
 The layout has already been transferred to Unity. Even the presentation has been already furnished. I hope to finish the level over the next week and have the layout of level 2 (*Be a Hero*) complete on paper and even put in blockout.
 
