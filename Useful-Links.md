@@ -14,6 +14,7 @@
 # Specific Code Helper
 
 * [Pick-Up objects mechanic](https://answers.unity.com/questions/1268357/pick-upthrow-object.html)
+* [FPS climbing on edges](http://www.mattsnippets.com/fps-based-on-unity-controller-part-6/)
 
 # Moodboard
 
