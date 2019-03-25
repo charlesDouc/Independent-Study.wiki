@@ -174,3 +174,75 @@ I know I know. This feels like a lot for one level. But I rather create an inter
 The layout has already been transferred to Unity. Even the presentation has been already furnished. I hope to finish the level over the next week and have the layout of level 2 (*Be a Hero*) complete on paper and even put in blockout.
 
 I’m a bit behind schedule now, because of the time I attributed to the theme of each level. But if I have the time, a wish list item for level 1, would be that if you are promoted, you’ll have time to get to your *daughter’s* dance show across the street. Making allusion to another catch phrase *Be a Better Father*. Of course, if you get fired, you can’t get there in time. Making you, a failure, in your attempts of becoming a better citizen. That’s a bit of a stretch to realize, but man, it would help in getting that utopia/dystopia feeling.
+
+# One Month Left // 03.12.19
+
+It’s been a while since the last dev log. A lot happened in those 4 weeks, but I felt overwhelmed with the midterm exams and other priorities. It’s now time to summarize and look back on the decisions that occurred during the last month.
+
+### The Office Level
+
+To catch up where the last dev log finished, I continued working on the office level for quite a while. I started implementing the desks room where the player would need to stop time, jump on a thrown object and makes his way over all the work tables. I found that amusing and had a nice gameplay element with this scenario. Although, I could see that it would require me a lot of energy to polish it and integrate all the scenery and narrative aspects. In other words, I wouldn’t have time to make all 3 levels with the same attention to details. 
+
+I had to make a decision at this point to have a complete demo by the end of the semester.
+
+### 2 weeks of silence
+
+After the realization that my previous roadmap won’t work for this project, I put the development on hold to focus on other important matters. My website, my CV, my identity on the market. Basically for two weeks, I put all my efforts on rebranding my personal website and updating my social media stuff in preparation for job applications. 
+
+Even if this work is not directly link to Interval, I think it’s still relevant to this independent study since this game is highly linked to what I want to do after this final semester. 
+
+Rebranding is always a challenge. I’m trying to do it every year to question myself on what I want to reflect and what I’m trying to be. This year, I got rid of the small fonts and discrete visuals and colours to let all the space for huge text and popping colours. I wanted to put my game design work in first plan and let the graphic design stuff behind. After all, I think my graphic design skills can be seen in my games too and on the general appearance of the website. 
+
+After two weeks, I pushed everything. I don’t know why, because I didn’t expect more traffic by changing my website, but it still felt underwhelming seeing that I did all of that for basically, no one. 
+
+I started sending CV and job applications, but so far, all have been rejected. Which is not discouraging or frustrating, since I still have a good day job at the moment. I don’t send CV to big companies too, because I don’t want to spend the next 5 years working on stuff that I don’t like. 
+
+I’ve decided, after discussing with my CART colleagues, that it would be a good idea to submit Interval for the D/CART end of the year exhibition. It would be a good opportunity for me to have some external play testers as well as some visibility in the inner circle of CART. Also, it would give me a good deadline to deliver a playable demo.
+
+### New inspirations
+
+With a new deadline in mind, I needed to get the demo on rail again, but in another direction. I’m starting to get annoyed at this trial and error workflow that I have so far. I feel like this project is standing still for months now, even if I worked many hours per week on it. 
+
+First decision for the demo, let’s get all the narrative out! The art style of the lab will stay, but there will be no explicit narrative elements integrated in the demo. I want to deliver a complete experience focusing on visuals and gameplay.
+
+For sure, my already made tutorials room will be used in the final demo. The following rooms will reflect the already discussed mechanics. First set of room (after the tutorial) will focus on perfect timing events. Second range will be on colours, and the final set will involve sounds. 
+
+Making gameplay sequence is not easy. Coming back from my two weeks of silence, I need to start quickly grey boxing (again…) the complete demo. To do so, I search for some inspirations. I reopened my book *Characteristics of Games*, and read back some passage that are more inline with the single-player games. 
+
+During that time, a new game also emerged on Steam (and it’s free!) This game, called *When the Darkness comes*, by Sirhaian (Montreal-based artist), came at a very good time. Even if I can’t relate with the depression theme directly, some ideas in the game struck me (hint: using your computer’s data to invoke you directly in the game). It made me think that I could use players’ time data to integrate in my game.
+
+Another inspiration comes from my animated film class, *The World of Tomorrow*, by Don Hertzfeldt, is a short movie that explains complex theories (cloning, time travel, immortality, life) while keeping a childish impression. The visuals are also minimalist, but it is efficient and great at the end.
+
+### Building the Demo
+
+Building the grey box for the complete demo is going great so far. I’ve implemented 75% of the rooms to this date. Each *section* is divided by a simpler version of the relaxation room. Those divisions are basically the same, but it’s an excuse to implement my apple stuff that I talk about since last fall. After all, even if this is a demo, I want to raise questions on how this tech demo could have a future with an integrated narrative. The demo will still end with the breakthrough of nature (manifesting through the apple).
+
+The tutorial rooms did not change much, although, I polished the mechanics (as always) to facilitate navigation. For instance, it’s now possible to stop time while holding an object. This feature helps the player on the placement of a holding object. Instead of throwing an object and need a perfect timing to stop that object mid-air, you can just enter the interval without throwing the object. This one will stay in its position. If reality comes back, since the object did not receive any force from a trow, it will just fall on the ground with gravity.
+
+Speaking of gravity, I’ve lighted up the global gravitational force of the game. That way, the player has more control when jumping and it’s easier to throw objects around.
+
+After the tutorial rooms, the player enters a vertical chamber. While I despite platforming for FPS, I’m trying to get some parkour going on by switching between the Interval and reality. The room is separated by two distinct areas. On the ground floor, the player needs to use boxes to navigate towards the second floor. After going into a staircase, the player needs to watch the clock and times himself with moving projectiles that are thrown at a specific time (every 10 sec). By stopping those projectiles, the player can find his way towards the exit of the room. 
+
+After passing another relaxation room, the player enters the colour rooms. I developed a simple matching button mechanic for this section of the demo. Basically, in each room, there are several buttons with coloured cables linking them (passing through walls and standing on the floor). You can’t see all the cables at the same time, meaning that you need to note them before processing. Buttons that are matching with their cable colours will activate something (like disabling a door) when both are pushed within a 1.5 sec interval. The player is then forced to enter the Interval to push both buttons within the time limit. Problem is, colours don’t exist in the Interval. That’s why it’s a bit of a memory game to figure out which buttons cables are matching together.
+
+For now I only have two colour rooms. The third and last one will be centred around activating 4 matching buttons to be able to progress to the next section. The buttons’ cables would cross inside a more sort of indoor building (with the first 4 buttons standing outside of this one).
+
+The final section is about a sound mechanic, on which I’m still working on. However, I’ve created a pre-demo build and will start to make some play test sessions and get a little bit of feedback on what I have done so far.
+
+I have one month to complete this demo now. Having the CART exhibition as a finish line is good to keep me on track and deliver something that is polished and has a great quality value. I’m now excited to crush on Interval for the next 4 weeks.
+
+# Rejected.. lol // 03.19.19
+
+> *Unfortunately, your project titled “Interval” will not be featured in the exhibition in April. This year we had many submissions and had to be selective on what projects were accepted.*
+>
+>*We look forward to seeing you at the show’s opening day on April 23rd!*
+
+Oh well. That’s a bit of a surprise to be honest. Not that I take anything for granted, but since Interval is my biggest CART project so far, with more than 7 months of production, I thought the project would have been a good candidate for a CART exhibition. Although, if the creative board decided that *Interval* should not be in that exhibition, fair enough, I’ll find somewhere else to showcase it. 
+
+Not going to lie though, rejection is always hard on the moral. Even with a shell, it’s always disappointing, especially when it concerns something you are working on for so many hours, days now.
+
+But let’s get out of those negative thoughts out of the way and let’s concentrate on the positive. I’ve done some play testing sessions with the pre-demo, and witness interesting stuff. Players got into the game and manage to get out without me standing by or them asking me questions during their play through. Even if the surfing mechanics of the fourth tutorial room is not yet finished, I witnessed a player who got at the exit without using my temporary rail. The way he did it was to jump towards the exit, while constantly switching between the Interval and reality. That way, the moving platform always stood right under the player.
+
+Globally, I was pretty happy with the results of my play testing sessions. I think the mechanics are easy to understand, which is good. It’s already complex to polish those mechanics, I’m glad at this point that I chose for simplicity over complexity, gameplay wise.
+
+I’m moving forward by adding esthetics elements and reworking the rooms inside Blender. I'll start integrating everything inside Unity over the next week.
